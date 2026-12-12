@@ -1,0 +1,418 @@
+{
+ "bc_0025": {
+  "test_id": {
+   "episodes": 500,
+   "success_rate": 0.116,
+   "success_ci95": [
+    0.09081324505614743,
+    0.14704246197558635
+   ],
+   "failure_rate": 0.0,
+   "timeout_rate": 0.884,
+   "final_distance_cm": 16.27844323511197,
+   "final_distance_cm_mean": 17.4791662490359,
+   "final_distance_cm_mean_ci95": [
+    16.574551260670606,
+    18.352410714420397
+   ],
+   "time_to_success_s": 2.056551724137931,
+   "time_to_success_ci95": [
+    1.8006724137931036,
+    2.367689655172413
+   ],
+   "push_efficiency": 0.8395192026006781,
+   "tip_path_m": 0.7536950905573347,
+   "action_jerk": 0.06595895968377591,
+   "eval_seconds": 41.20586534699942
+  },
+  "test_ood": {
+   "episodes": 500,
+   "success_rate": 0.05,
+   "success_ci95": [
+    0.03409350665098192,
+    0.07276865002683111
+   ],
+   "failure_rate": 0.0,
+   "timeout_rate": 0.95,
+   "final_distance_cm": 23.24428726079785,
+   "final_distance_cm_mean": 23.943391344201615,
+   "final_distance_cm_mean_ci95": [
+    22.907460134582557,
+    24.95074097366293
+   ],
+   "time_to_success_s": 2.5824000000000003,
+   "time_to_success_ci95": [
+    2.31352,
+    2.880000000000001
+   ],
+   "push_efficiency": 0.9012186919773062,
+   "tip_path_m": 0.8694695699108379,
+   "action_jerk": 0.06976956381648779,
+   "eval_seconds": 43.57161610100047
+  }
+ },
+ "bc_0050": {
+  "test_id": {
+   "episodes": 500,
+   "success_rate": 0.236,
+   "success_ci95": [
+    0.20088068978132578,
+    0.27514510880299115
+   ],
+   "failure_rate": 0.0,
+   "timeout_rate": 0.764,
+   "final_distance_cm": 14.09013577338875,
+   "final_distance_cm_mean": 14.246943445731194,
+   "final_distance_cm_mean_ci95": [
+    13.462455283619281,
+    15.017613631354934
+   ],
+   "time_to_success_s": 1.8742372881355935,
+   "time_to_success_ci95": [
+    1.733220338983051,
+    2.0237372881355933
+   ],
+   "push_efficiency": 0.8673271631539169,
+   "tip_path_m": 0.7692046246780301,
+   "action_jerk": 0.07367303309962153,
+   "eval_seconds": 38.50478440900042
+  },
+  "test_ood": {
+   "episodes": 500,
+   "success_rate": 0.132,
+   "success_ci95": [
+    0.10511627994905025,
+    0.16449543928969462
+   ],
+   "failure_rate": 0.0,
+   "timeout_rate": 0.868,
+   "final_distance_cm": 17.088245121225945,
+   "final_distance_cm_mean": 17.90586461213406,
+   "final_distance_cm_mean_ci95": [
+    17.021095384534213,
+    18.79166152429565
+   ],
+   "time_to_success_s": 2.710909090909091,
+   "time_to_success_ci95": [
+    2.461757575757576,
+    2.981227272727272
+   ],
+   "push_efficiency": 0.8859580727291456,
+   "tip_path_m": 0.9362471662711966,
+   "action_jerk": 0.07629530569538474,
+   "eval_seconds": 41.103360069999326
+  }
+ },
+ "bc_0100": {
+  "test_id": {
+   "episodes": 500,
+   "success_rate": 0.428,
+   "success_ci95": [
+    0.3853409873798005,
+    0.47175695768864956
+   ],
+   "failure_rate": 0.0,
+   "timeout_rate": 0.572,
+   "final_distance_cm": 12.321410237839995,
+   "final_distance_cm_mean": 12.527940466927905,
+   "final_distance_cm_mean_ci95": [
+    11.656514409908674,
+    13.46531263134166
+   ],
+   "time_to_success_s": 2.1629906542056077,
+   "time_to_success_ci95": [
+    2.0233457943925233,
+    2.311411214953271
+   ],
+   "push_efficiency": 0.8207524882104427,
+   "tip_path_m": 0.7476977839993247,
+   "action_jerk": 0.07796918453276157,
+   "eval_seconds": 35.42846664599983
+  },
+  "test_ood": {
+   "episodes": 500,
+   "success_rate": 0.22,
+   "success_ci95": [
+    0.1859003473955845,
+    0.2583694389817214
+   ],
+   "failure_rate": 0.0,
+   "timeout_rate": 0.78,
+   "final_distance_cm": 16.665687810382064,
+   "final_distance_cm_mean": 16.572435925721205,
+   "final_distance_cm_mean_ci95": [
+    15.694530540748788,
+    17.493814367790065
+   ],
+   "time_to_success_s": 2.842545454545454,
+   "time_to_success_ci95": [
+    2.6312727272727274,
+    3.0625636363636364
+   ],
+   "push_efficiency": 0.8260912497068842,
+   "tip_path_m": 0.902781786893098,
+   "action_jerk": 0.0754115740917623,
+   "eval_seconds": 42.19549865599947
+  }
+ },
+ "bc_0250": {
+  "test_id": {
+   "episodes": 500,
+   "success_rate": 0.636,
+   "success_ci95": [
+    0.5929368106752564,
+    0.676989293084338
+   ],
+   "failure_rate": 0.0,
+   "timeout_rate": 0.364,
+   "final_distance_cm": 2.930102511276068,
+   "final_distance_cm_mean": 7.422252718399003,
+   "final_distance_cm_mean_ci95": [
+    6.732723839592684,
+    8.085119039718737
+   ],
+   "time_to_success_s": 2.1225157232704404,
+   "time_to_success_ci95": [
+    1.9978553459119495,
+    2.2464182389937104
+   ],
+   "push_efficiency": 0.8335284310693678,
+   "tip_path_m": 0.6407880447360879,
+   "action_jerk": 0.08941550811380147,
+   "eval_seconds": 30.790368863999902
+  },
+  "test_ood": {
+   "episodes": 500,
+   "success_rate": 0.404,
+   "success_ci95": [
+    0.3618784697205358,
+    0.44758545703739777
+   ],
+   "failure_rate": 0.0,
+   "timeout_rate": 0.596,
+   "final_distance_cm": 9.758567078792172,
+   "final_distance_cm_mean": 11.164440718837762,
+   "final_distance_cm_mean_ci95": [
+    10.421061043628251,
+    11.952611512924259
+   ],
+   "time_to_success_s": 3.173465346534653,
+   "time_to_success_ci95": [
+    2.9861386138613866,
+    3.349514851485149
+   ],
+   "push_efficiency": 0.7674988027543349,
+   "tip_path_m": 0.9224980673881389,
+   "action_jerk": 0.08491046138107777,
+   "eval_seconds": 39.01259581600061
+  }
+ },
+ "bc_0500": {
+  "test_id": {
+   "episodes": 500,
+   "success_rate": 0.86,
+   "success_ci95": [
+    0.82683247567339,
+    0.8876777989843596
+   ],
+   "failure_rate": 0.0,
+   "timeout_rate": 0.14,
+   "final_distance_cm": 2.8378319629367703,
+   "final_distance_cm_mean": 3.4576926683155778,
+   "final_distance_cm_mean_ci95": [
+    3.2764821329254095,
+    3.6715846829884753
+   ],
+   "time_to_success_s": 1.9684651162790698,
+   "time_to_success_ci95": [
+    1.881393023255814,
+    2.0638186046511624
+   ],
+   "push_efficiency": 0.8676965781739384,
+   "tip_path_m": 0.5421969347892243,
+   "action_jerk": 0.10881645283102989,
+   "eval_seconds": 22.087259703999734
+  },
+  "test_ood": {
+   "episodes": 500,
+   "success_rate": 0.514,
+   "success_ci95": [
+    0.47025071185469686,
+    0.5575357988264379
+   ],
+   "failure_rate": 0.0,
+   "timeout_rate": 0.486,
+   "final_distance_cm": 2.9932254401472345,
+   "final_distance_cm_mean": 6.7541475900929155,
+   "final_distance_cm_mean_ci95": [
+    6.2036398393353664,
+    7.3406905452608795
+   ],
+   "time_to_success_s": 2.5492607003891052,
+   "time_to_success_ci95": [
+    2.432373540856031,
+    2.6727120622568097
+   ],
+   "push_efficiency": 0.873042681600262,
+   "tip_path_m": 0.7460866108896036,
+   "action_jerk": 0.09227372302860022,
+   "eval_seconds": 35.071350191999954
+  }
+ },
+ "bc_1000": {
+  "test_id": {
+   "episodes": 500,
+   "success_rate": 0.978,
+   "success_ci95": [
+    0.9610387448516022,
+    0.9876721198328542
+   ],
+   "failure_rate": 0.0,
+   "timeout_rate": 0.022,
+   "final_distance_cm": 2.844707728146272,
+   "final_distance_cm_mean": 2.8340142920256017,
+   "final_distance_cm_mean_ci95": [
+    2.7860927214134046,
+    2.890818416463114
+   ],
+   "time_to_success_s": 2.0402453987730063,
+   "time_to_success_ci95": [
+    1.9582004089979552,
+    2.1225398773006137
+   ],
+   "push_efficiency": 0.8508096755750041,
+   "tip_path_m": 0.5025032673287422,
+   "action_jerk": 0.12364160882681609,
+   "eval_seconds": 18.527892814000552
+  },
+  "test_ood": {
+   "episodes": 500,
+   "success_rate": 0.658,
+   "success_ci95": [
+    0.6153554148443917,
+    0.698235205699843
+   ],
+   "failure_rate": 0.0,
+   "timeout_rate": 0.342,
+   "final_distance_cm": 2.9443728580412563,
+   "final_distance_cm_mean": 4.079832173019317,
+   "final_distance_cm_mean_ci95": [
+    3.8227000438721466,
+    4.373226452815685
+   ],
+   "time_to_success_s": 3.448145896656535,
+   "time_to_success_ci95": [
+    3.3013920972644377,
+    3.593434650455927
+   ],
+   "push_efficiency": 0.7545296659106023,
+   "tip_path_m": 0.7883218973866497,
+   "action_jerk": 0.11827490269392729,
+   "eval_seconds": 35.04837343100007
+  }
+ },
+ "ppo_noreach": {
+  "test_id": {
+   "episodes": 500,
+   "success_rate": 0.856,
+   "success_ci95": [
+    0.822508879125479,
+    0.8840623924805179
+   ],
+   "failure_rate": 0.0,
+   "timeout_rate": 0.144,
+   "final_distance_cm": 2.8308162738676694,
+   "final_distance_cm_mean": 3.9637523685183473,
+   "final_distance_cm_mean_ci95": [
+    3.636174356604697,
+    4.299728335405022
+   ],
+   "time_to_success_s": 3.063831775700935,
+   "time_to_success_ci95": [
+    2.9723200934579435,
+    3.1541191588785047
+   ],
+   "push_efficiency": 0.7459591759907279,
+   "tip_path_m": 0.6769983124414923,
+   "action_jerk": 0.16905397369898856,
+   "eval_seconds": 28.17793636100032
+  },
+  "test_ood": {
+   "episodes": 500,
+   "success_rate": 0.636,
+   "success_ci95": [
+    0.5929368106752564,
+    0.676989293084338
+   ],
+   "failure_rate": 0.0,
+   "timeout_rate": 0.364,
+   "final_distance_cm": 2.932219120511972,
+   "final_distance_cm_mean": 8.300809534829444,
+   "final_distance_cm_mean_ci95": [
+    7.508039209624686,
+    9.097200039017833
+   ],
+   "time_to_success_s": 3.7342138364779873,
+   "time_to_success_ci95": [
+    3.6250125786163525,
+    3.849182389937107
+   ],
+   "push_efficiency": 0.7772241697731697,
+   "tip_path_m": 0.9479845665053339,
+   "action_jerk": 0.1752380888024345,
+   "eval_seconds": 34.605216622000626
+  }
+ },
+ "sac_noher": {
+  "test_id": {
+   "episodes": 500,
+   "success_rate": 0.094,
+   "success_ci95": [
+    0.07142604659353205,
+    0.12276514365356148
+   ],
+   "failure_rate": 0.0,
+   "timeout_rate": 0.906,
+   "final_distance_cm": 13.909759163461278,
+   "final_distance_cm_mean": 13.696075751718434,
+   "final_distance_cm_mean_ci95": [
+    13.230538424478821,
+    14.133842435713214
+   ],
+   "time_to_success_s": 1.56,
+   "time_to_success_ci95": [
+    1.443404255319149,
+    1.6834255319148943
+   ],
+   "push_efficiency": 0.8288710464532506,
+   "tip_path_m": 0.30228826544956755,
+   "action_jerk": 0.06372745451040827,
+   "eval_seconds": 14.318459158001133
+  },
+  "test_ood": {
+   "episodes": 500,
+   "success_rate": 0.02,
+   "success_ci95": [
+    0.010899065235569357,
+    0.03642056855409787
+   ],
+   "failure_rate": 0.0,
+   "timeout_rate": 0.98,
+   "final_distance_cm": 25.484067529607223,
+   "final_distance_cm_mean": 25.134753596132065,
+   "final_distance_cm_mean_ci95": [
+    24.752845703994158,
+    25.480982855952405
+   ],
+   "time_to_success_s": 2.028,
+   "time_to_success_ci95": [
+    1.8239999999999998,
+    2.2680000000000002
+   ],
+   "push_efficiency": 0.8730205666373054,
+   "tip_path_m": 0.26385858533181916,
+   "action_jerk": 0.020367693725208483,
+   "eval_seconds": 14.728454254000098
+  }
+ }
+}

@@ -1,0 +1,13 @@
+# For a light CPU-only PyTorch:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+numpy>=1.26
+torch>=2.2
+mujoco>=3.2
+gymnasium>=1.0
+stable-baselines3>=2.4
+matplotlib>=3.8
+pillow>=10
+imageio>=2.31
+imageio-ffmpeg>=0.5
+pytest>=8
+ruff>=0.5

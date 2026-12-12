@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arm-push"
+version = "0.1.0"
+description = "Tabletop pushing with a simulated Franka Panda (MuJoCo): scripted expert vs behaviour cloning (+DAgger) vs PPO vs SAC+HER."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26",
+    "torch>=2.2",
+    "mujoco>=3.2",
+    "gymnasium>=1.0",
+    "stable-baselines3>=2.4",
+    "matplotlib>=3.8",
+    "pillow>=10",
+    "imageio>=2.31",
+    "imageio-ffmpeg>=0.5",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5"]
+
+[tool.setuptools]
+packages = ["env", "expert", "models", "bc", "rl", "eval"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
